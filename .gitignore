@@ -1,0 +1,7 @@
+data/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.download
+*.log
+.pytest_cache/

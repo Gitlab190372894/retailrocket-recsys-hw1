@@ -1,0 +1,40 @@
+{
+  "raw_rows": 2756101,
+  "raw_users": 1407580,
+  "raw_items": 235061,
+  "missing": {
+    "timestamp": 0,
+    "visitorid": 0,
+    "event": 0,
+    "itemid": 0,
+    "transactionid": 2733644
+  },
+  "events_raw": {
+    "view": 2664312,
+    "addtocart": 69332,
+    "transaction": 22457
+  },
+  "duplicates_removed": 460,
+  "rows": 300396,
+  "users": 60341,
+  "items": 4952,
+  "train_rows": 289879,
+  "validation_rows": 6883,
+  "test_rows": 3634,
+  "unique_pairs": 189903,
+  "events_selected": {
+    "view": 284929,
+    "addtocart": 11550,
+    "transaction": 3917
+  },
+  "train_end": 1438387200000,
+  "validation_end": 1440460800000,
+  "selection": "train-only top-5000 items; users >=2 distinct retained items; <=1000 train events",
+  "sparsity": 0.9993644661510314,
+  "validation_raw_future_rows": 425559,
+  "validation_unknown_user_rows": 404688,
+  "validation_outside_catalog_rows": 302444,
+  "test_raw_future_rows": 431336,
+  "test_unknown_user_rows": 416943,
+  "test_outside_catalog_rows": 318079
+}

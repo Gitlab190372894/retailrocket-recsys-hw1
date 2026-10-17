@@ -1,0 +1,165 @@
+{
+  "primary_metric": "NDCG@10",
+  "k": 10,
+  "train_end_exclusive_utc": "2015-08-01T00:00:00Z",
+  "validation_end_exclusive_utc": "2015-08-25T00:00:00Z",
+  "relevance": "any future view/addtocart/transaction on a previously unseen warm item",
+  "candidates": "full frozen train catalog minus all known interactions",
+  "validation_users": 1156,
+  "search_space": {
+    "ItemKNN": [
+      {
+        "neighbors": 50,
+        "shrink": 0.0
+      },
+      {
+        "neighbors": 50,
+        "shrink": 20.0
+      },
+      {
+        "neighbors": 150,
+        "shrink": 0.0
+      },
+      {
+        "neighbors": 150,
+        "shrink": 20.0
+      }
+    ],
+    "iALS": [
+      {
+        "factors": 32,
+        "regularization": 1.0,
+        "alpha": 10.0,
+        "iterations": 12
+      },
+      {
+        "factors": 32,
+        "regularization": 10.0,
+        "alpha": 40.0,
+        "iterations": 12
+      },
+      {
+        "factors": 64,
+        "regularization": 1.0,
+        "alpha": 40.0,
+        "iterations": 12
+      },
+      {
+        "factors": 64,
+        "regularization": 10.0,
+        "alpha": 10.0,
+        "iterations": 12
+      }
+    ],
+    "EASE": [
+      {
+        "regularization": 10.0
+      },
+      {
+        "regularization": 50.0
+      },
+      {
+        "regularization": 200.0
+      },
+      {
+        "regularization": 1000.0
+      }
+    ],
+    "FM": [
+      {
+        "factors": 32,
+        "learning_rate": 0.005,
+        "epochs": 8,
+        "weight_decay": 0.0001,
+        "negatives": 4
+      },
+      {
+        "factors": 32,
+        "learning_rate": 0.01,
+        "epochs": 12,
+        "weight_decay": 0.0001,
+        "negatives": 4
+      },
+      {
+        "factors": 64,
+        "learning_rate": 0.005,
+        "epochs": 12,
+        "weight_decay": 0.0001,
+        "negatives": 4
+      },
+      {
+        "factors": 64,
+        "learning_rate": 0.01,
+        "epochs": 8,
+        "weight_decay": 0.0001,
+        "negatives": 4
+      }
+    ],
+    "FunnelALS": [
+      {
+        "factors": 32,
+        "regularization": 1.0,
+        "alpha": 10.0,
+        "iterations": 12,
+        "view_ceiling": 0.35
+      },
+      {
+        "factors": 32,
+        "regularization": 1.0,
+        "alpha": 10.0,
+        "iterations": 12,
+        "view_ceiling": 0.5
+      },
+      {
+        "factors": 32,
+        "regularization": 10.0,
+        "alpha": 40.0,
+        "iterations": 12,
+        "view_ceiling": 0.35
+      },
+      {
+        "factors": 32,
+        "regularization": 10.0,
+        "alpha": 40.0,
+        "iterations": 12,
+        "view_ceiling": 0.5
+      },
+      {
+        "factors": 64,
+        "regularization": 1.0,
+        "alpha": 40.0,
+        "iterations": 12,
+        "view_ceiling": 0.35
+      },
+      {
+        "factors": 64,
+        "regularization": 1.0,
+        "alpha": 40.0,
+        "iterations": 12,
+        "view_ceiling": 0.5
+      },
+      {
+        "factors": 64,
+        "regularization": 10.0,
+        "alpha": 10.0,
+        "iterations": 12,
+        "view_ceiling": 0.35
+      },
+      {
+        "factors": 64,
+        "regularization": 10.0,
+        "alpha": 10.0,
+        "iterations": 12,
+        "view_ceiling": 0.5
+      }
+    ]
+  },
+  "cold_start": "warm-start cohort fixed from train; unknown users/items excluded and counted",
+  "selection": "train-only top-5000 items; users >=2 distinct retained items; <=1000 train events",
+  "tie_break": "ascending item ID",
+  "test_users": 700,
+  "test_relevant_pairs": 1795,
+  "validation_relevant_pairs": 3123,
+  "refit": "train+validation",
+  "total_seconds": 194.03969159998815
+}

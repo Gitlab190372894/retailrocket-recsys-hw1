@@ -1,0 +1,18 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.2",
+    "torch": "2.11.0+cu128",
+    "matplotlib": "3.10.9",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "seed": 42,
+  "primary_metric": "NDCG@10",
+  "torch_threads": 8,
+  "deterministic_algorithms": true,
+  "tf32": false
+}

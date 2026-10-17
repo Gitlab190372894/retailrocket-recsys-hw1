@@ -1,0 +1,482 @@
+[
+  {
+    "model": "ItemKNN",
+    "internal_user_id": 2,
+    "history_size": 3,
+    "recommended_internal_items": [
+      1162,
+      3080,
+      3364,
+      3431,
+      1961,
+      2462,
+      2866,
+      4950,
+      2518,
+      2967
+    ],
+    "relevant_internal_items": [
+      1625
+    ]
+  },
+  {
+    "model": "ItemKNN",
+    "internal_user_id": 51,
+    "history_size": 3,
+    "recommended_internal_items": [
+      449,
+      67,
+      3994,
+      1791,
+      590,
+      2476,
+      312,
+      3539,
+      1187,
+      2417
+    ],
+    "relevant_internal_items": [
+      4675
+    ]
+  },
+  {
+    "model": "ItemKNN",
+    "internal_user_id": 70,
+    "history_size": 13,
+    "recommended_internal_items": [
+      396,
+      96,
+      2549,
+      381,
+      3028,
+      4567,
+      2836,
+      2676,
+      4378,
+      2513
+    ],
+    "relevant_internal_items": [
+      3555
+    ]
+  },
+  {
+    "model": "iALS",
+    "internal_user_id": 2,
+    "history_size": 3,
+    "recommended_internal_items": [
+      4501,
+      2866,
+      1521,
+      2967,
+      3364,
+      1755,
+      3431,
+      1162,
+      4752,
+      3494
+    ],
+    "relevant_internal_items": [
+      1625
+    ]
+  },
+  {
+    "model": "iALS",
+    "internal_user_id": 51,
+    "history_size": 3,
+    "recommended_internal_items": [
+      1187,
+      449,
+      2417,
+      4870,
+      4299,
+      2476,
+      3539,
+      1791,
+      366,
+      3610
+    ],
+    "relevant_internal_items": [
+      4675
+    ]
+  },
+  {
+    "model": "iALS",
+    "internal_user_id": 70,
+    "history_size": 13,
+    "recommended_internal_items": [
+      937,
+      4898,
+      2295,
+      1082,
+      852,
+      1787,
+      2549,
+      396,
+      338,
+      2334
+    ],
+    "relevant_internal_items": [
+      3555
+    ]
+  },
+  {
+    "model": "EASE",
+    "internal_user_id": 2,
+    "history_size": 3,
+    "recommended_internal_items": [
+      3431,
+      2462,
+      3364,
+      2866,
+      1162,
+      4481,
+      3080,
+      671,
+      4501,
+      1521
+    ],
+    "relevant_internal_items": [
+      1625
+    ]
+  },
+  {
+    "model": "EASE",
+    "internal_user_id": 51,
+    "history_size": 3,
+    "recommended_internal_items": [
+      449,
+      1187,
+      2476,
+      1791,
+      67,
+      2417,
+      3994,
+      3539,
+      590,
+      366
+    ],
+    "relevant_internal_items": [
+      4675
+    ]
+  },
+  {
+    "model": "EASE",
+    "internal_user_id": 70,
+    "history_size": 13,
+    "recommended_internal_items": [
+      96,
+      2549,
+      396,
+      4898,
+      3028,
+      381,
+      4567,
+      4378,
+      2836,
+      2676
+    ],
+    "relevant_internal_items": [
+      3555
+    ]
+  },
+  {
+    "model": "FM",
+    "internal_user_id": 2,
+    "history_size": 3,
+    "recommended_internal_items": [
+      671,
+      3431,
+      2462,
+      1521,
+      4830,
+      3799,
+      4129,
+      4481,
+      3364,
+      4108
+    ],
+    "relevant_internal_items": [
+      1625
+    ]
+  },
+  {
+    "model": "FM",
+    "internal_user_id": 51,
+    "history_size": 3,
+    "recommended_internal_items": [
+      3416,
+      1724,
+      2434,
+      2629,
+      2733,
+      2473,
+      1276,
+      1964,
+      4374,
+      3994
+    ],
+    "relevant_internal_items": [
+      4675
+    ]
+  },
+  {
+    "model": "FM",
+    "internal_user_id": 70,
+    "history_size": 13,
+    "recommended_internal_items": [
+      4898,
+      3106,
+      3291,
+      114,
+      4126,
+      2295,
+      2334,
+      875,
+      3166,
+      4896
+    ],
+    "relevant_internal_items": [
+      3555
+    ]
+  },
+  {
+    "model": "FunnelALS",
+    "internal_user_id": 2,
+    "history_size": 3,
+    "recommended_internal_items": [
+      3431,
+      4501,
+      4756,
+      1755,
+      4830,
+      2293,
+      2967,
+      1521,
+      2866,
+      3494
+    ],
+    "relevant_internal_items": [
+      1625
+    ]
+  },
+  {
+    "model": "FunnelALS",
+    "internal_user_id": 51,
+    "history_size": 3,
+    "recommended_internal_items": [
+      1187,
+      449,
+      4299,
+      2417,
+      4870,
+      366,
+      2476,
+      1791,
+      3539,
+      1621
+    ],
+    "relevant_internal_items": [
+      4675
+    ]
+  },
+  {
+    "model": "FunnelALS",
+    "internal_user_id": 70,
+    "history_size": 13,
+    "recommended_internal_items": [
+      937,
+      1082,
+      3424,
+      852,
+      2617,
+      833,
+      2334,
+      2646,
+      3694,
+      616
+    ],
+    "relevant_internal_items": [
+      3555
+    ]
+  },
+  {
+    "model": "Popularity",
+    "internal_user_id": 2,
+    "history_size": 3,
+    "recommended_internal_items": [
+      3316,
+      2733,
+      2462,
+      4103,
+      2302,
+      3106,
+      379,
+      3937,
+      1022,
+      48
+    ],
+    "relevant_internal_items": [
+      1625
+    ]
+  },
+  {
+    "model": "Popularity",
+    "internal_user_id": 51,
+    "history_size": 3,
+    "recommended_internal_items": [
+      3316,
+      2733,
+      2462,
+      4103,
+      2302,
+      3106,
+      379,
+      3937,
+      1022,
+      48
+    ],
+    "relevant_internal_items": [
+      4675
+    ]
+  },
+  {
+    "model": "Popularity",
+    "internal_user_id": 70,
+    "history_size": 13,
+    "recommended_internal_items": [
+      3316,
+      2733,
+      2462,
+      4103,
+      2302,
+      3106,
+      379,
+      3937,
+      1022,
+      48
+    ],
+    "relevant_internal_items": [
+      3555
+    ]
+  },
+  {
+    "model": "FM_ID_only",
+    "internal_user_id": 2,
+    "history_size": 3,
+    "recommended_internal_items": [
+      2462,
+      2293,
+      2723,
+      374,
+      4763,
+      4188,
+      3224,
+      4911,
+      880,
+      113
+    ],
+    "relevant_internal_items": [
+      1625
+    ]
+  },
+  {
+    "model": "FM_ID_only",
+    "internal_user_id": 51,
+    "history_size": 3,
+    "recommended_internal_items": [
+      3106,
+      4756,
+      3209,
+      2628,
+      675,
+      678,
+      2092,
+      306,
+      2381,
+      3095
+    ],
+    "relevant_internal_items": [
+      4675
+    ]
+  },
+  {
+    "model": "FM_ID_only",
+    "internal_user_id": 70,
+    "history_size": 13,
+    "recommended_internal_items": [
+      1683,
+      2302,
+      659,
+      1285,
+      4675,
+      635,
+      935,
+      3226,
+      1179,
+      949
+    ],
+    "relevant_internal_items": [
+      3555
+    ]
+  },
+  {
+    "model": "FunnelALS_matched",
+    "internal_user_id": 2,
+    "history_size": 3,
+    "recommended_internal_items": [
+      3431,
+      4501,
+      4756,
+      1755,
+      4830,
+      2293,
+      2967,
+      1521,
+      2866,
+      3494
+    ],
+    "relevant_internal_items": [
+      1625
+    ]
+  },
+  {
+    "model": "FunnelALS_matched",
+    "internal_user_id": 51,
+    "history_size": 3,
+    "recommended_internal_items": [
+      1187,
+      449,
+      4299,
+      2417,
+      4870,
+      366,
+      2476,
+      1791,
+      3539,
+      1621
+    ],
+    "relevant_internal_items": [
+      4675
+    ]
+  },
+  {
+    "model": "FunnelALS_matched",
+    "internal_user_id": 70,
+    "history_size": 13,
+    "recommended_internal_items": [
+      937,
+      1082,
+      3424,
+      852,
+      2617,
+      833,
+      2334,
+      2646,
+      3694,
+      616
+    ],
+    "relevant_internal_items": [
+      3555
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "runs": 2,
+  "same_machine": true,
+  "same_seed": 42,
+  "ignored_columns": [
+    "fit_seconds"
+  ],
+  "checks": {
+    "test": {
+      "rows": 8,
+      "all_metrics_and_parameters_exactly_equal": true
+    },
+    "validation": {
+      "rows": 24,
+      "all_metrics_and_parameters_exactly_equal": true
+    }
+  }
+}
