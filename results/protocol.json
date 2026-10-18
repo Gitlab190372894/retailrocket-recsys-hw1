@@ -161,5 +161,5 @@
   "test_relevant_pairs": 1795,
   "validation_relevant_pairs": 3123,
   "refit": "train+validation",
-  "total_seconds": 194.03969159998815
+  "total_seconds": 174.59050930000376
 }
