@@ -20,9 +20,9 @@ from models.item_knn import ItemKNN
 from models.ials import ImplicitALS
 from models.ease import EASE
 from models.fm import FactorizationMachine
-from models.custom_als import FunnelALS
+from models.custom_als import PlaytimeALS
 from recsys.data import (download, prepare, interaction_matrices, relevance, metadata,
-                         save_json, TRAIN_END, VAL_END)
+                         save_json)
 from recsys.evaluation import evaluate, bootstrap_mean, Popularity
 
 SEED = 42
@@ -35,11 +35,11 @@ GRIDS = {
     "FM": [dict(factors=f, learning_rate=lr, epochs=e, weight_decay=1e-4, negatives=4)
            for f, lr, e in [(32, .005, 8), (32, .01, 12), (64, .005, 12), (64, .01, 8)]],
 }
-GRIDS["FunnelALS"] = [dict(p, view_ceiling=ceiling) for p in GRIDS["iALS"] for ceiling in [.35, .5]]
+GRIDS["PlaytimeALS"] = [dict(p, playtime_scale=ceiling) for p in GRIDS["iALS"] for ceiling in [120, 600]]
 CLASSES = {"ItemKNN": ItemKNN, "iALS": ImplicitALS, "EASE": EASE,
-           "FM": FactorizationMachine, "FunnelALS": FunnelALS,
+           "FM": FactorizationMachine, "PlaytimeALS": PlaytimeALS,
            "Popularity": Popularity, "FM_ID_only": FactorizationMachine,
-           "FunnelALS_matched": FunnelALS}
+           "PlaytimeALS_matched": PlaytimeALS}
 
 
 def reset(seed=SEED):
@@ -53,7 +53,7 @@ def reset(seed=SEED):
 
 def fit_model(name, params, frame, shape, meta, device):
     reset()
-    binary, counts, custom = interaction_matrices(frame, shape, params.get("view_ceiling", .5))
+    binary, counts, custom = interaction_matrices(frame, shape, params.get("playtime_scale", 600))
     model = CLASSES[name](**params, device=device, seed=SEED)
     started = time.perf_counter()
     model.fit(binary, counts=counts, custom_targets=custom, metadata=meta)
@@ -83,15 +83,15 @@ def main(device="auto", out="results"):
     data = prepare()
     save_json(out / "data_stats.json", data["stats"])
     print(data["stats"], flush=True)
-    train_meta = metadata(data["item_ids"], TRAIN_END)
-    final_meta = metadata(data["item_ids"], VAL_END)
+    train_meta = metadata(data["item_ids"])
+    final_meta = train_meta
     save_json(out / "metadata_stats.json", {
         stage: {k: v for k, v in m.items() if k not in ["category", "parent"]}
         for stage, m in [("train", train_meta), ("train_validation", final_meta)]})
     val_users, val_relevant, val_seen = relevance(data["validation"], data["train"], data["shape"])
     save_json(out / "protocol.json", {"primary_metric": PRIMARY, "k": 10,
-        "train_end_exclusive_utc": "2015-08-01T00:00:00Z", "validation_end_exclusive_utc": "2015-08-25T00:00:00Z",
-        "relevance": "any future view/addtocart/transaction on a previously unseen warm item",
+        "split": "independent random pair holdout 80/10/10, seed=42; no interaction timestamps",
+        "relevance": "held-out played game (minutes>0), absent from known library",
         "candidates": "full frozen train catalog minus all known interactions",
         "validation_users": len(val_users), "search_space": GRIDS,
         "cold_start": "warm-start cohort fixed from train; unknown users/items excluded and counted",
@@ -121,7 +121,7 @@ def main(device="auto", out="results"):
     # Дополнительные контроли используют выбранные настройки, без поиска по test.
     best["Popularity"] = {}
     best["FM_ID_only"] = dict(best["FM"], use_metadata=False)
-    best["FunnelALS_matched"] = dict(best["iALS"], view_ceiling=best["FunnelALS"]["view_ceiling"])
+    best["PlaytimeALS_matched"] = dict(best["iALS"], playtime_scale=best["PlaytimeALS"]["playtime_scale"])
     save_json(out / "best_params.json", best)
     final_train = pd.concat([data["train"], data["validation"]], ignore_index=True)
     test_users, test_relevant, test_seen = relevance(data["test"], final_train, data["shape"])
@@ -139,7 +139,7 @@ def main(device="auto", out="results"):
             truth = test_relevant.indices[test_relevant.indptr[user]:test_relevant.indptr[user + 1]]
             examples.append({"model": name, "internal_user_id": user,
                              "history_size": int(test_seen[user].nnz),
-                             "recommended_internal_items": ranked[pos].tolist(), "relevant_internal_items": truth.tolist()})
+                             "recommended_internal_items": ranked[pos].tolist(), "recommended_titles": [final_meta["titles"][i] for i in ranked[pos]], "relevant_internal_items": truth.tolist()})
         pd.DataFrame(test_rows).to_csv(out / "test.csv", index=False)
         print(metrics, "fit_seconds", round(fit_seconds, 2), flush=True)
         del model
@@ -149,7 +149,7 @@ def main(device="auto", out="results"):
     np.savez_compressed(out / "per_user_metrics.npz", users=test_users, **per_user)
     save_json(out / "recommendation_examples.json", examples)
     comparisons = {}
-    for new, old in [("FM", "FM_ID_only"), ("FunnelALS", "iALS"), ("FunnelALS_matched", "iALS")]:
+    for new, old in [("FM", "FM_ID_only"), ("PlaytimeALS", "iALS"), ("PlaytimeALS_matched", "iALS")]:
         difference = per_user[new][:, 1] - per_user[old][:, 1]
         comparisons[f"{new} minus {old}"] = {"mean_ndcg_difference": float(difference.mean()),
                                                 "paired_bootstrap_95_ci": bootstrap_mean(difference)}

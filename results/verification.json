@@ -1,12 +1,12 @@
 {
   "notebook_executed_without_errors": true,
-  "executed_code_cells": 11,
+  "executed_code_cells": 9,
   "validation_trials": 24,
   "final_models_and_controls": 8,
-  "sample_rows": 300396,
-  "users": 60341,
-  "items": 4952,
-  "test_users": 700,
+  "sample_rows": 268741,
+  "users": 5062,
+  "items": 3000,
+  "test_users": 4501,
   "same_users_and_candidates": true,
   "hyperparameters_selected_on_validation": true,
   "per_user_metrics_match_tables": true,
@@ -30,18 +30,18 @@
     "deterministic_algorithms": true,
     "tf32": false
   },
-  "open_organizational_item": "Retailrocket approval by instructor not supplied",
+  "open_organizational_item": "Steam instructor approval not supplied; not found in course branch 26s-msai 38bb9fd",
   "source_sha256": {
     "models/__init__.py": "5866a5e91a785c004f8c40d7722de3ed9ff90b5afc32e41ec480747607a38c92",
-    "models/custom_als.py": "a24622376b06d48fbe5d9196bbfcd30838ba4dcfc8c6531e1113a3eb20156e27",
+    "models/custom_als.py": "a534ab3c5a744ad1286807f8143fcd0c714c20f8741afa8cbb8d4774da681918",
     "models/ease.py": "a486abe63891b4cdb3a4ba86da42633e4810544c977452d1d00e9e77a6c1d867",
     "models/fm.py": "8a950a74962936c8b4708e21d8b75075856d09714ec108ed2501e826ae72ffef",
     "models/ials.py": "e917ad004a3fd5af7a9de9e149b7573b8cd1a2c42c717d8b128dc89f03e8b014",
     "models/item_knn.py": "0ec3006d97433797bb22cbe1620b27a009387d07cc598ab532e2156f93285d10",
     "recsys/__init__.py": "410eb85e7816ffe86e20967eaea931028d57c20da328eed81f1909e5585a74d1",
-    "recsys/data.py": "4502837f8548ddaabdb6ab3fcc6f95ccf9a0bbedf3afd45354d0e73e0b86dcd6",
+    "recsys/data.py": "1cd9308f47289465db7b0f360e07cc9c08421beb19f3f68cdae2dafe2152bea2",
     "recsys/evaluation.py": "9638a59712cc8faffbacb8091921ea95a946519153f4fede85595c5e611afa13",
-    "run_experiments.py": "5aa74f62188171150352a92cb5ec5a3d609b26924dbcb0577bef1912f42beccf",
+    "run_experiments.py": "5ddd823e4e5803ce5e8f3a5ba5e1614f333762249e4301be5c8759822d2fbcb8",
     "requirements.txt": "3d1dc90785d85ce53ebd354713558a9819c6763d4acad089bb81785f48877cfe"
   }
 }

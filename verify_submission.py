@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 import nbformat
 
-from recsys.data import prepare, relevance, save_json
+from recsys.data import prepare, relevance, save_json, SHA256
 from run_experiments import GRIDS
 
 
@@ -20,8 +20,8 @@ def verify():
     assert all(c.execution_count is not None for c in code_cells)
     errors = [o for c in code_cells for o in c.outputs if o.output_type == 'error']
     assert not errors, errors
-    assert len([o for c in code_cells for o in c.outputs if 'image/png' in o.get('data', {})]) >= 3
-    assert any('from run_experiments import main' in c.source and 'main(device=device)' in c.source for c in code_cells)
+    assert len([o for c in code_cells for o in c.outputs if 'image/png' in o.get('data', {})]) >= 2
+    assert any('from run_experiments import main' in c.source and 'main()' in c.source for c in code_cells)
     assert Path('experiments.html').stat().st_size > 100_000
     validation = pd.read_csv('results/validation.csv')
     final = pd.read_csv('results/test.csv').set_index('model')
@@ -41,10 +41,16 @@ def verify():
         winner = trials.sort_values('trial', kind='stable').loc[lambda x: x['NDCG@10'] == x['NDCG@10'].max()].iloc[0]
         assert best[model] == json.loads(winner.params)
         assert all(json.loads(trials.iloc[i].params) == grid[i] for i in range(len(grid)))
-    assert {k:v for k,v in best['FunnelALS_matched'].items() if k != 'view_ceiling'} == best['iALS']
+    assert {k:v for k,v in best['PlaytimeALS_matched'].items() if k != 'playtime_scale'} == best['iALS']
     assert {k:v for k,v in best['FM_ID_only'].items() if k != 'use_metadata'} == best['FM']
     assert best['FM_ID_only']['use_metadata'] is False
     data = prepare()
+    split_pairs = [set(zip(data[stage].u, data[stage].i)) for stage in ['train', 'validation', 'test']]
+    assert not (split_pairs[0] & split_pairs[1] or split_pairs[0] & split_pairs[2] or split_pairs[1] & split_pairs[2])
+    assert set(data['train'].i) == set(range(data['shape'][1]))
+    assert data['train'].groupby('u').size().min() >= 5
+    assert 100_000 <= data['stats']['rows'] <= 2_000_000
+    assert min(data['shape']) >= 1000
     known = pd.concat([data['train'],data['validation']], ignore_index=True)
     users, truth, seen = relevance(data['test'], known, data['shape'])
     assert len(users) == protocol['test_users'] == final.evaluated_users.iloc[0]
@@ -65,20 +71,20 @@ def verify():
         assert sorted(example['relevant_internal_items']) == sorted(truth[user].indices.tolist())
     manifest = json.loads(Path('results/data_manifest.json').read_text(encoding='utf-8'))
     for name, info in manifest.items():
-        path = Path('data/raw') / name
+        path = Path('data/steam') / name
         assert path.stat().st_size == info['bytes']
         digest = hashlib.sha256()
         with path.open('rb') as stream:
             for chunk in iter(lambda:stream.read(1024*1024), b''):
                 digest.update(chunk)
-        assert digest.hexdigest() == info['sha256']
+        assert digest.hexdigest() == info['sha256'] == SHA256[name]
     report = {'notebook_executed_without_errors': True, 'executed_code_cells': len(code_cells),
               'validation_trials': len(validation), 'final_models_and_controls': len(final),
               'sample_rows': data['stats']['rows'], 'users': data['shape'][0], 'items': data['shape'][1],
               'test_users': len(users), 'same_users_and_candidates': True, 'hyperparameters_selected_on_validation': True,
               'per_user_metrics_match_tables': True, 'example_rankings_exclude_known': True,
               'raw_file_hashes_verified': True, 'environment': environment,
-              'open_organizational_item': 'Retailrocket approval by instructor not supplied'}
+              'open_organizational_item': 'Steam instructor approval not supplied; not found in course branch 26s-msai 38bb9fd'}
     source_files = sorted(Path('models').glob('*.py')) + sorted(Path('recsys').glob('*.py'))
     source_files += [Path('run_experiments.py'), Path('requirements.txt')]
     report['source_sha256'] = {path.as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()

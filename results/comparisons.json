@@ -1,23 +1,23 @@
 {
   "FM minus FM_ID_only": {
-    "mean_ndcg_difference": 0.020512732932242456,
+    "mean_ndcg_difference": -0.012149036231589996,
     "paired_bootstrap_95_ci": [
-      0.010154497807888607,
-      0.03125561708615388
+      -0.01740753673451216,
+      -0.007116569899990914
     ]
   },
-  "FunnelALS minus iALS": {
-    "mean_ndcg_difference": 0.0035159956642560543,
+  "PlaytimeALS minus iALS": {
+    "mean_ndcg_difference": -0.012817726620837463,
     "paired_bootstrap_95_ci": [
-      -0.0035698686507969674,
-      0.010408089112765098
+      -0.017441342040077187,
+      -0.00807361499842316
     ]
   },
-  "FunnelALS_matched minus iALS": {
-    "mean_ndcg_difference": 0.0035159956642560543,
+  "PlaytimeALS_matched minus iALS": {
+    "mean_ndcg_difference": -0.012817726620837463,
     "paired_bootstrap_95_ci": [
-      -0.0035698686507969674,
-      0.010408089112765098
+      -0.017441342040077187,
+      -0.00807361499842316
     ]
   }
 }

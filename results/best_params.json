@@ -1,45 +1,45 @@
 {
   "ItemKNN": {
-    "neighbors": 50,
-    "shrink": 20.0
+    "neighbors": 150,
+    "shrink": 0.0
   },
   "iALS": {
-    "factors": 64,
+    "factors": 32,
     "regularization": 1.0,
-    "alpha": 40.0,
+    "alpha": 10.0,
     "iterations": 12
   },
   "EASE": {
-    "regularization": 1000.0
+    "regularization": 200.0
   },
   "FM": {
-    "factors": 64,
-    "learning_rate": 0.01,
+    "factors": 32,
+    "learning_rate": 0.005,
     "epochs": 8,
     "weight_decay": 0.0001,
     "negatives": 4
   },
-  "FunnelALS": {
-    "factors": 64,
+  "PlaytimeALS": {
+    "factors": 32,
     "regularization": 1.0,
-    "alpha": 40.0,
+    "alpha": 10.0,
     "iterations": 12,
-    "view_ceiling": 0.5
+    "playtime_scale": 120
   },
   "Popularity": {},
   "FM_ID_only": {
-    "factors": 64,
-    "learning_rate": 0.01,
+    "factors": 32,
+    "learning_rate": 0.005,
     "epochs": 8,
     "weight_decay": 0.0001,
     "negatives": 4,
     "use_metadata": false
   },
-  "FunnelALS_matched": {
-    "factors": 64,
+  "PlaytimeALS_matched": {
+    "factors": 32,
     "regularization": 1.0,
-    "alpha": 40.0,
+    "alpha": 10.0,
     "iterations": 12,
-    "view_ceiling": 0.5
+    "playtime_scale": 120
   }
 }

@@ -1,0 +1,245 @@
+{
+  "repository": "https://github.com/girafe-ai/recsys/tree/26s-msai",
+  "commit": "38bb9fdfa190676d21a4fb68f50d721521ae59b7",
+  "scope": "All .py/.md/.ipynb sources and extractable PDF text; no OCR of image-only pages",
+  "files_checked": [
+    {
+      "file": "README.md",
+      "steam_mentions": 0
+    },
+    {
+      "file": "lectures/RecSys_lect01_intro.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "lectures/Recsys_lect02_learning_to_rank.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "lectures/RecSys_lect03_slim_fm_tower_nns.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "lectures/RecSys_lect04_matrix_factorizations.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "lectures/RecSys_lect05_high_load.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "lectures/RecSys_lect06_neural_ranking.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "lectures/RecSys_lect07_i2i_service.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_01_intro/recsys_01_movielens_surprise_en.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_02_measuring_recsys/seminar_02_evaluation.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_03_cf_algorithms/scipy_sparse.md",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_03_cf_algorithms/seminar_03_collaborative_filtering.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_04_als/ALS_notes.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_04_als/seminar_04_als.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_05_incremental_als/seminar_05_incremental_als.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_06_fm_pagerank/seminar_06_fm_pagerank.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_07_boosting_ranking/seminar_07_boosting_ranking.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_08_regression_vs_ranking_content_als/seminar_08_regression_vs_ranking_content_als.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_09_dcn_neural_ranking/dcn_notes.pdf",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_09_dcn_neural_ranking/seminar_09_neural_ranking.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/README.md",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/metrics.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/seminar.ipynb",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/config.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/loggers.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/options.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/templates.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/utils.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/base.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/dae.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/vae.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/__init__.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/bert.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/transformer.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/__init__.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/attention/multi_head.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/attention/single.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/attention/__init__.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/embedding/bert.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/embedding/position.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/embedding/segment.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/embedding/token.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/embedding/__init__.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/utils/feed_forward.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/utils/gelu.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/utils/layer_norm.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/utils/sublayer.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/models/bert_modules/utils/__init__.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/trainers/base.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/trainers/bert.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/trainers/dae.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/trainers/utils.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/trainers/vae.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_10_bert4rec/seminar/bert4rec_modules_and_configs/trainers/__init__.py",
+      "steam_mentions": 0
+    },
+    {
+      "file": "seminar_11_i2i_service/seminar_11_item2item_service.ipynb",
+      "steam_mentions": 0
+    }
+  ],
+  "steam_mentions": 0,
+  "user_exclusions": [
+    "Retailrocket",
+    "VK-LSVD",
+    "Yambda",
+    "Criteo",
+    "Wikispeedia"
+  ],
+  "local_tz_exclusions": [
+    "MovieLens",
+    "Netflix Prize",
+    "Last.fm"
+  ],
+  "instructor_approval": "not supplied; absence in course is not approval"
+}

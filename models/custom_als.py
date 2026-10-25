@@ -2,8 +2,8 @@
 from models.ials import ImplicitALS
 
 
-class FunnelALS(ImplicitALS):
+class PlaytimeALS(ImplicitALS):
     def fit(self, binary, counts=None, custom_targets=None, **kwargs):
         if custom_targets is None:
-            raise ValueError("FunnelALS требует graded target по просмотрам/корзинам/покупкам")
+            raise ValueError("PlaytimeALS требует graded target по времени игры")
         return super().fit(binary, counts=counts, targets=custom_targets)

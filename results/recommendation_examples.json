@@ -1,482 +1,866 @@
 [
   {
     "model": "ItemKNN",
-    "internal_user_id": 2,
-    "history_size": 3,
+    "internal_user_id": 0,
+    "history_size": 80,
     "recommended_internal_items": [
-      1162,
-      3080,
-      3364,
-      3431,
-      1961,
-      2462,
-      2866,
-      4950,
-      2518,
-      2967
+      838,
+      22,
+      673,
+      11,
+      191,
+      10,
+      584,
+      489,
+      1083,
+      1657
+    ],
+    "recommended_titles": [
+      "Terraria",
+      "Portal 2",
+      "Saints Row: The Third",
+      "Counter-Strike: Source",
+      "Sid Meier's Civilization® V",
+      "Half-Life 2",
+      "Magicka",
+      "Arma 2: Operation Arrowhead",
+      "FTL: Faster Than Light",
+      "Rust"
     ],
     "relevant_internal_items": [
-      1625
+      142,
+      238,
+      845,
+      1061
     ]
   },
   {
     "model": "ItemKNN",
-    "internal_user_id": 51,
-    "history_size": 3,
+    "internal_user_id": 1,
+    "history_size": 72,
     "recommended_internal_items": [
-      449,
-      67,
-      3994,
-      1791,
-      590,
-      2476,
-      312,
-      3539,
-      1187,
-      2417
+      23,
+      103,
+      754,
+      838,
+      170,
+      26,
+      399,
+      1172,
+      385,
+      772
+    ],
+    "recommended_titles": [
+      "Counter-Strike: Global Offensive",
+      "Garry's Mod",
+      "72850",
+      "Terraria",
+      "Just Cause 2",
+      "Killing Floor",
+      "PAYDAY™ The Heist",
+      "Chivalry: Medieval Warfare",
+      "Fallout: New Vegas",
+      "91310"
     ],
     "relevant_internal_items": [
-      4675
+      23,
+      103,
+      164,
+      268,
+      838,
+      917,
+      1086,
+      2705
     ]
   },
   {
     "model": "ItemKNN",
-    "internal_user_id": 70,
-    "history_size": 13,
+    "internal_user_id": 2,
+    "history_size": 21,
     "recommended_internal_items": [
-      396,
-      96,
-      2549,
-      381,
-      3028,
-      4567,
-      2836,
-      2676,
-      4378,
-      2513
+      103,
+      23,
+      2181,
+      838,
+      1161,
+      1327,
+      22,
+      754,
+      11,
+      1172
+    ],
+    "recommended_titles": [
+      "Garry's Mod",
+      "Counter-Strike: Global Offensive",
+      "Unturned",
+      "Terraria",
+      "PAYDAY 2",
+      "Warframe",
+      "Portal 2",
+      "72850",
+      "Counter-Strike: Source",
+      "Chivalry: Medieval Warfare"
     ],
     "relevant_internal_items": [
-      3555
+      531,
+      838,
+      1079
+    ]
+  },
+  {
+    "model": "iALS",
+    "internal_user_id": 0,
+    "history_size": 80,
+    "recommended_internal_items": [
+      352,
+      1761,
+      1186,
+      1068,
+      1155,
+      1657,
+      1492,
+      1974,
+      1347,
+      399
+    ],
+    "recommended_titles": [
+      "The Witcher 2: Assassins of Kings Enhanced Edition",
+      "Borderlands: The Pre-Sequel",
+      "Far Cry 3",
+      "Starbound",
+      "PlanetSide 2",
+      "Rust",
+      "Middle-earth™: Shadow of Mordor™",
+      "This War of Mine",
+      "Killing Floor 2",
+      "PAYDAY™ The Heist"
+    ],
+    "relevant_internal_items": [
+      142,
+      238,
+      845,
+      1061
+    ]
+  },
+  {
+    "model": "iALS",
+    "internal_user_id": 1,
+    "history_size": 72,
+    "recommended_internal_items": [
+      170,
+      23,
+      413,
+      1908,
+      632,
+      103,
+      405,
+      1163,
+      580,
+      588
+    ],
+    "recommended_titles": [
+      "Just Cause 2",
+      "Counter-Strike: Global Offensive",
+      "Battlefield: Bad Company™ 2",
+      "Evolve Stage 2",
+      "Medal of Honor™",
+      "Garry's Mod",
+      "Burnout Paradise: The Ultimate Box",
+      "Scribblenauts Unlimited",
+      "42690",
+      "43110"
+    ],
+    "relevant_internal_items": [
+      23,
+      103,
+      164,
+      268,
+      838,
+      917,
+      1086,
+      2705
     ]
   },
   {
     "model": "iALS",
     "internal_user_id": 2,
-    "history_size": 3,
+    "history_size": 21,
     "recommended_internal_items": [
-      4501,
-      2866,
-      1521,
-      2967,
-      3364,
-      1755,
-      3431,
-      1162,
-      4752,
-      3494
+      2059,
+      23,
+      1327,
+      2396,
+      103,
+      2181,
+      2331,
+      838,
+      1452,
+      1908
+    ],
+    "recommended_titles": [
+      "Brawlhalla",
+      "Counter-Strike: Global Offensive",
+      "Warframe",
+      "Dirty Bomb®",
+      "Garry's Mod",
+      "Unturned",
+      "TERA",
+      "Terraria",
+      "BattleBlock Theater®",
+      "Evolve Stage 2"
     ],
     "relevant_internal_items": [
-      1625
+      531,
+      838,
+      1079
     ]
   },
   {
-    "model": "iALS",
-    "internal_user_id": 51,
-    "history_size": 3,
+    "model": "EASE",
+    "internal_user_id": 0,
+    "history_size": 80,
     "recommended_internal_items": [
-      1187,
-      449,
-      2417,
-      4870,
-      4299,
-      2476,
-      3539,
-      1791,
-      366,
-      3610
+      11,
+      2396,
+      352,
+      838,
+      1657,
+      399,
+      1303,
+      1186,
+      673,
+      1061
+    ],
+    "recommended_titles": [
+      "Counter-Strike: Source",
+      "Dirty Bomb®",
+      "The Witcher 2: Assassins of Kings Enhanced Edition",
+      "Terraria",
+      "Rust",
+      "PAYDAY™ The Heist",
+      "Heroes &amp; Generals",
+      "Far Cry 3",
+      "Saints Row: The Third",
+      "DARK SOULS™: Prepare To Die™ Edition"
     ],
     "relevant_internal_items": [
-      4675
+      142,
+      238,
+      845,
+      1061
     ]
   },
   {
-    "model": "iALS",
-    "internal_user_id": 70,
-    "history_size": 13,
+    "model": "EASE",
+    "internal_user_id": 1,
+    "history_size": 72,
     "recommended_internal_items": [
-      937,
-      4898,
-      2295,
-      1082,
-      852,
-      1787,
-      2549,
-      396,
-      338,
-      2334
+      23,
+      103,
+      399,
+      588,
+      1086,
+      170,
+      754,
+      917,
+      413,
+      6
+    ],
+    "recommended_titles": [
+      "Counter-Strike: Global Offensive",
+      "Garry's Mod",
+      "PAYDAY™ The Heist",
+      "43110",
+      "212910",
+      "Just Cause 2",
+      "72850",
+      "Call of Duty®: Black Ops II",
+      "Battlefield: Bad Company™ 2",
+      "Half-Life"
     ],
     "relevant_internal_items": [
-      3555
+      23,
+      103,
+      164,
+      268,
+      838,
+      917,
+      1086,
+      2705
     ]
   },
   {
     "model": "EASE",
     "internal_user_id": 2,
-    "history_size": 3,
+    "history_size": 21,
     "recommended_internal_items": [
-      3431,
-      2462,
-      3364,
-      2866,
-      1162,
-      4481,
-      3080,
-      671,
-      4501,
-      1521
+      1327,
+      23,
+      2181,
+      2059,
+      1161,
+      2331,
+      2501,
+      2396,
+      2325,
+      103
+    ],
+    "recommended_titles": [
+      "Warframe",
+      "Counter-Strike: Global Offensive",
+      "Unturned",
+      "Brawlhalla",
+      "PAYDAY 2",
+      "TERA",
+      "AdVenture Capitalist",
+      "Dirty Bomb®",
+      "Don't Starve Together",
+      "Garry's Mod"
     ],
     "relevant_internal_items": [
-      1625
+      531,
+      838,
+      1079
     ]
   },
   {
-    "model": "EASE",
-    "internal_user_id": 51,
-    "history_size": 3,
+    "model": "FM",
+    "internal_user_id": 0,
+    "history_size": 80,
     "recommended_internal_items": [
-      449,
-      1187,
-      2476,
-      1791,
-      67,
-      2417,
-      3994,
-      3539,
-      590,
-      366
+      1657,
+      838,
+      1011,
+      1068,
+      121,
+      919,
+      2851,
+      489,
+      1974,
+      1166
+    ],
+    "recommended_titles": [
+      "Rust",
+      "Terraria",
+      "Loadout",
+      "Starbound",
+      "Star Wars: Battlefront 2 (Classic, 2005)",
+      "Hitman: Absolution™",
+      "Stardew Valley",
+      "Arma 2: Operation Arrowhead",
+      "This War of Mine",
+      "Hotline Miami"
     ],
     "relevant_internal_items": [
-      4675
+      142,
+      238,
+      845,
+      1061
     ]
   },
   {
-    "model": "EASE",
-    "internal_user_id": 70,
-    "history_size": 13,
+    "model": "FM",
+    "internal_user_id": 1,
+    "history_size": 72,
     "recommended_internal_items": [
-      96,
-      2549,
-      396,
-      4898,
-      3028,
-      381,
-      4567,
-      4378,
-      2836,
-      2676
+      23,
+      399,
+      26,
+      1303,
+      917,
+      217,
+      170,
+      1086,
+      103,
+      6
+    ],
+    "recommended_titles": [
+      "Counter-Strike: Global Offensive",
+      "PAYDAY™ The Heist",
+      "Killing Floor",
+      "Heroes &amp; Generals",
+      "Call of Duty®: Black Ops II",
+      "Call of Duty: World at War",
+      "Just Cause 2",
+      "212910",
+      "Garry's Mod",
+      "Half-Life"
     ],
     "relevant_internal_items": [
-      3555
+      23,
+      103,
+      164,
+      268,
+      838,
+      917,
+      1086,
+      2705
     ]
   },
   {
     "model": "FM",
     "internal_user_id": 2,
-    "history_size": 3,
+    "history_size": 21,
     "recommended_internal_items": [
-      671,
-      3431,
-      2462,
-      1521,
-      4830,
-      3799,
-      4129,
-      4481,
-      3364,
-      4108
+      838,
+      23,
+      1161,
+      754,
+      2181,
+      22,
+      866,
+      385,
+      945,
+      1175
+    ],
+    "recommended_titles": [
+      "Terraria",
+      "Counter-Strike: Global Offensive",
+      "PAYDAY 2",
+      "72850",
+      "Unturned",
+      "Portal 2",
+      "The Binding of Isaac",
+      "Fallout: New Vegas",
+      "Awesomenauts - the 2D moba",
+      "219740"
     ],
     "relevant_internal_items": [
-      1625
+      531,
+      838,
+      1079
     ]
   },
   {
-    "model": "FM",
-    "internal_user_id": 51,
-    "history_size": 3,
+    "model": "PlaytimeALS",
+    "internal_user_id": 0,
+    "history_size": 80,
     "recommended_internal_items": [
-      3416,
-      1724,
-      2434,
-      2629,
-      2733,
-      2473,
-      1276,
-      1964,
-      4374,
-      3994
+      584,
+      1593,
+      1061,
+      1068,
+      1155,
+      1186,
+      2061,
+      2851,
+      1233,
+      2682
+    ],
+    "recommended_titles": [
+      "Magicka",
+      "Risk of Rain",
+      "DARK SOULS™: Prepare To Die™ Edition",
+      "Starbound",
+      "PlanetSide 2",
+      "Far Cry 3",
+      "292030",
+      "Stardew Valley",
+      "Cry of Fear",
+      "Fallout 4"
     ],
     "relevant_internal_items": [
-      4675
+      142,
+      238,
+      845,
+      1061
     ]
   },
   {
-    "model": "FM",
-    "internal_user_id": 70,
-    "history_size": 13,
+    "model": "PlaytimeALS",
+    "internal_user_id": 1,
+    "history_size": 72,
     "recommended_internal_items": [
-      4898,
-      3106,
-      3291,
-      114,
-      4126,
-      2295,
-      2334,
-      875,
-      3166,
-      4896
+      399,
+      405,
+      23,
+      917,
+      579,
+      580,
+      1086,
+      919,
+      661,
+      449
+    ],
+    "recommended_titles": [
+      "PAYDAY™ The Heist",
+      "Burnout Paradise: The Ultimate Box",
+      "Counter-Strike: Global Offensive",
+      "Call of Duty®: Black Ops II",
+      "42680",
+      "42690",
+      "212910",
+      "Hitman: Absolution™",
+      "Mafia II",
+      "Poker Night at the Inventory"
     ],
     "relevant_internal_items": [
-      3555
+      23,
+      103,
+      164,
+      268,
+      838,
+      917,
+      1086,
+      2705
     ]
   },
   {
-    "model": "FunnelALS",
+    "model": "PlaytimeALS",
     "internal_user_id": 2,
-    "history_size": 3,
+    "history_size": 21,
     "recommended_internal_items": [
-      3431,
-      4501,
-      4756,
-      1755,
-      4830,
-      2293,
-      2967,
-      1521,
-      2866,
-      3494
+      1327,
+      23,
+      1161,
+      2059,
+      22,
+      884,
+      103,
+      838,
+      2181,
+      1452
+    ],
+    "recommended_titles": [
+      "Warframe",
+      "Counter-Strike: Global Offensive",
+      "PAYDAY 2",
+      "Brawlhalla",
+      "Portal 2",
+      "Torchlight II",
+      "Garry's Mod",
+      "Terraria",
+      "Unturned",
+      "BattleBlock Theater®"
     ],
     "relevant_internal_items": [
-      1625
+      531,
+      838,
+      1079
     ]
   },
   {
-    "model": "FunnelALS",
-    "internal_user_id": 51,
-    "history_size": 3,
+    "model": "Popularity",
+    "internal_user_id": 0,
+    "history_size": 80,
     "recommended_internal_items": [
-      1187,
-      449,
-      4299,
-      2417,
-      4870,
-      366,
-      2476,
-      1791,
-      3539,
-      1621
+      838,
+      22,
+      11,
+      1155,
+      1657,
+      18,
+      1303,
+      10,
+      1011,
+      191
+    ],
+    "recommended_titles": [
+      "Terraria",
+      "Portal 2",
+      "Counter-Strike: Source",
+      "PlanetSide 2",
+      "Rust",
+      "Portal",
+      "Heroes &amp; Generals",
+      "Half-Life 2",
+      "Loadout",
+      "Sid Meier's Civilization® V"
     ],
     "relevant_internal_items": [
-      4675
+      142,
+      238,
+      845,
+      1061
     ]
   },
   {
-    "model": "FunnelALS",
-    "internal_user_id": 70,
-    "history_size": 13,
+    "model": "Popularity",
+    "internal_user_id": 1,
+    "history_size": 72,
     "recommended_internal_items": [
-      937,
-      1082,
-      3424,
-      852,
-      2617,
-      833,
-      2334,
-      2646,
-      3694,
-      616
+      23,
+      103,
+      838,
+      754,
+      1327,
+      1155,
+      2153,
+      1657,
+      1172,
+      1303
+    ],
+    "recommended_titles": [
+      "Counter-Strike: Global Offensive",
+      "Garry's Mod",
+      "Terraria",
+      "72850",
+      "Warframe",
+      "PlanetSide 2",
+      "Robocraft",
+      "Rust",
+      "Chivalry: Medieval Warfare",
+      "Heroes &amp; Generals"
     ],
     "relevant_internal_items": [
-      3555
+      23,
+      103,
+      164,
+      268,
+      838,
+      917,
+      1086,
+      2705
     ]
   },
   {
     "model": "Popularity",
     "internal_user_id": 2,
-    "history_size": 3,
+    "history_size": 21,
     "recommended_internal_items": [
-      3316,
-      2733,
-      2462,
-      4103,
-      2302,
-      3106,
-      379,
-      3937,
-      1022,
-      48
+      23,
+      103,
+      2181,
+      838,
+      1161,
+      22,
+      11,
+      754,
+      1327,
+      2153
+    ],
+    "recommended_titles": [
+      "Counter-Strike: Global Offensive",
+      "Garry's Mod",
+      "Unturned",
+      "Terraria",
+      "PAYDAY 2",
+      "Portal 2",
+      "Counter-Strike: Source",
+      "72850",
+      "Warframe",
+      "Robocraft"
     ],
     "relevant_internal_items": [
-      1625
+      531,
+      838,
+      1079
     ]
   },
   {
-    "model": "Popularity",
-    "internal_user_id": 51,
-    "history_size": 3,
+    "model": "FM_ID_only",
+    "internal_user_id": 0,
+    "history_size": 80,
     "recommended_internal_items": [
-      3316,
-      2733,
-      2462,
-      4103,
-      2302,
-      3106,
-      379,
-      3937,
-      1022,
-      48
+      1166,
+      838,
+      1068,
+      1440,
+      352,
+      673,
+      1492,
+      2682,
+      2325,
+      1347
+    ],
+    "recommended_titles": [
+      "Hotline Miami",
+      "Terraria",
+      "Starbound",
+      "Deus Ex: Human Revolution - Director's Cut",
+      "The Witcher 2: Assassins of Kings Enhanced Edition",
+      "Saints Row: The Third",
+      "Middle-earth™: Shadow of Mordor™",
+      "Fallout 4",
+      "Don't Starve Together",
+      "Killing Floor 2"
     ],
     "relevant_internal_items": [
-      4675
+      142,
+      238,
+      845,
+      1061
     ]
   },
   {
-    "model": "Popularity",
-    "internal_user_id": 70,
-    "history_size": 13,
+    "model": "FM_ID_only",
+    "internal_user_id": 1,
+    "history_size": 72,
     "recommended_internal_items": [
-      3316,
-      2733,
-      2462,
-      4103,
-      2302,
-      3106,
-      379,
-      3937,
-      1022,
-      48
+      920,
+      23,
+      2396,
+      103,
+      1657,
+      1907,
+      580,
+      26,
+      2098,
+      2906
+    ],
+    "recommended_titles": [
+      "Tomb Raider",
+      "Counter-Strike: Global Offensive",
+      "Dirty Bomb®",
+      "Garry's Mod",
+      "Rust",
+      "Counter-Strike Nexon: Zombies",
+      "42690",
+      "Killing Floor",
+      "295110",
+      "H1Z1"
     ],
     "relevant_internal_items": [
-      3555
+      23,
+      103,
+      164,
+      268,
+      838,
+      917,
+      1086,
+      2705
     ]
   },
   {
     "model": "FM_ID_only",
     "internal_user_id": 2,
-    "history_size": 3,
+    "history_size": 21,
     "recommended_internal_items": [
-      2462,
-      2293,
-      2723,
-      374,
-      4763,
-      4188,
-      3224,
-      4911,
-      880,
-      113
+      2181,
+      22,
+      1011,
+      103,
+      399,
+      18,
+      1327,
+      11,
+      23,
+      188
+    ],
+    "recommended_titles": [
+      "Unturned",
+      "Portal 2",
+      "Loadout",
+      "Garry's Mod",
+      "PAYDAY™ The Heist",
+      "Portal",
+      "Warframe",
+      "Counter-Strike: Source",
+      "Counter-Strike: Global Offensive",
+      "BioShock Infinite"
     ],
     "relevant_internal_items": [
-      1625
+      531,
+      838,
+      1079
     ]
   },
   {
-    "model": "FM_ID_only",
-    "internal_user_id": 51,
-    "history_size": 3,
+    "model": "PlaytimeALS_matched",
+    "internal_user_id": 0,
+    "history_size": 80,
     "recommended_internal_items": [
-      3106,
-      4756,
-      3209,
-      2628,
-      675,
-      678,
-      2092,
-      306,
-      2381,
-      3095
+      584,
+      1593,
+      1061,
+      1068,
+      1155,
+      1186,
+      2061,
+      2851,
+      1233,
+      2682
+    ],
+    "recommended_titles": [
+      "Magicka",
+      "Risk of Rain",
+      "DARK SOULS™: Prepare To Die™ Edition",
+      "Starbound",
+      "PlanetSide 2",
+      "Far Cry 3",
+      "292030",
+      "Stardew Valley",
+      "Cry of Fear",
+      "Fallout 4"
     ],
     "relevant_internal_items": [
-      4675
+      142,
+      238,
+      845,
+      1061
     ]
   },
   {
-    "model": "FM_ID_only",
-    "internal_user_id": 70,
-    "history_size": 13,
+    "model": "PlaytimeALS_matched",
+    "internal_user_id": 1,
+    "history_size": 72,
     "recommended_internal_items": [
-      1683,
-      2302,
-      659,
-      1285,
-      4675,
-      635,
-      935,
-      3226,
-      1179,
-      949
+      399,
+      405,
+      23,
+      917,
+      579,
+      580,
+      1086,
+      919,
+      661,
+      449
+    ],
+    "recommended_titles": [
+      "PAYDAY™ The Heist",
+      "Burnout Paradise: The Ultimate Box",
+      "Counter-Strike: Global Offensive",
+      "Call of Duty®: Black Ops II",
+      "42680",
+      "42690",
+      "212910",
+      "Hitman: Absolution™",
+      "Mafia II",
+      "Poker Night at the Inventory"
     ],
     "relevant_internal_items": [
-      3555
+      23,
+      103,
+      164,
+      268,
+      838,
+      917,
+      1086,
+      2705
     ]
   },
   {
-    "model": "FunnelALS_matched",
+    "model": "PlaytimeALS_matched",
     "internal_user_id": 2,
-    "history_size": 3,
+    "history_size": 21,
     "recommended_internal_items": [
-      3431,
-      4501,
-      4756,
-      1755,
-      4830,
-      2293,
-      2967,
-      1521,
-      2866,
-      3494
+      1327,
+      23,
+      1161,
+      2059,
+      22,
+      884,
+      103,
+      838,
+      2181,
+      1452
+    ],
+    "recommended_titles": [
+      "Warframe",
+      "Counter-Strike: Global Offensive",
+      "PAYDAY 2",
+      "Brawlhalla",
+      "Portal 2",
+      "Torchlight II",
+      "Garry's Mod",
+      "Terraria",
+      "Unturned",
+      "BattleBlock Theater®"
     ],
     "relevant_internal_items": [
-      1625
-    ]
-  },
-  {
-    "model": "FunnelALS_matched",
-    "internal_user_id": 51,
-    "history_size": 3,
-    "recommended_internal_items": [
-      1187,
-      449,
-      4299,
-      2417,
-      4870,
-      366,
-      2476,
-      1791,
-      3539,
-      1621
-    ],
-    "relevant_internal_items": [
-      4675
-    ]
-  },
-  {
-    "model": "FunnelALS_matched",
-    "internal_user_id": 70,
-    "history_size": 13,
-    "recommended_internal_items": [
-      937,
-      1082,
-      3424,
-      852,
-      2617,
-      833,
-      2334,
-      2646,
-      3694,
-      616
-    ],
-    "relevant_internal_items": [
-      3555
+      531,
+      838,
+      1079
     ]
   }
 ]

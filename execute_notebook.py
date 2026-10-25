@@ -18,6 +18,7 @@ def export_html(nb, root):
     paths.extend(p for p in os.environ.get('JUPYTER_PATH', '').split(os.pathsep) if p)
     os.environ['JUPYTER_PATH'] = os.pathsep.join(dict.fromkeys(paths))
     html, _ = HTMLExporter().from_notebook_node(nb)
+    html = '\n'.join(line.rstrip() for line in html.splitlines()) + '\n'
     (root / 'experiments.html').write_text(html, encoding='utf-8')
 
 
@@ -26,7 +27,7 @@ def execute():
     os.chdir(root)
     prefix = root / ".venv" if (root / ".venv").exists() else Path(sys.prefix)
     subprocess.run([sys.executable, "-m", "ipykernel", "install", "--prefix", str(prefix),
-                    "--name", "retailrocket", "--display-name", "Python (Retailrocket)"], check=True)
+                    "--name", "steam-recsys", "--display-name", "Python (Steam)"], check=True)
     os.environ["JUPYTER_PATH"] = str(prefix / "share" / "jupyter") + os.pathsep + os.environ.get("JUPYTER_PATH", "")
     from build_notebook import build
     build()
@@ -37,7 +38,7 @@ def execute():
     def after_cell(cell, cell_index, **kwargs):
         nbformat.write(nb, path)
         print(f"Выполнена ячейка {cell_index + 1}/{len(nb.cells)}", flush=True)
-    client = NotebookClient(nb, timeout=14400, kernel_name="retailrocket",
+    client = NotebookClient(nb, timeout=14400, kernel_name="steam-recsys",
                             resources={"metadata": {"path": str(root)}}, on_cell_executed=after_cell)
     try:
         client.execute()

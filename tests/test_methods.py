@@ -65,20 +65,19 @@ class MathematicalChecks(unittest.TestCase):
         self.assertTrue(torch.isfinite(net.factors.weight.grad).all())
 
     def test_graded_target_changes_target_not_counts(self):
-        frame = pd.DataFrame({"u": [0, 0, 0, 0], "i": [0, 1, 1, 2],
-                              "event": ["view", "view", "addtocart", "transaction"]})
-        binary, counts, custom = interaction_matrices(frame, (1, 3))
-        np.testing.assert_array_equal(binary.toarray(), [[1, 1, 1]])
-        np.testing.assert_array_equal(counts.toarray(), [[1, 2, 1]])
-        self.assertLess(custom[0, 0], custom[0, 1])
-        self.assertAlmostEqual(float(custom[0, 1]), .7, places=6)
-        self.assertEqual(custom[0, 2], 1)
-        _, counts_again, different_target = interaction_matrices(frame, (1, 3), view_ceiling=.35)
-        np.testing.assert_array_equal(counts.toarray(), counts_again.toarray())
-        self.assertNotEqual(custom[0, 0], different_target[0, 0])
+        frame = pd.DataFrame({'u':[0,0,0], 'i':[0,1,2], 'minutes':[1,120,10000]})
+        binary, counts, custom = interaction_matrices(frame, (1,3))
+        np.testing.assert_array_equal(binary.toarray(), [[1,1,1]])
+        np.testing.assert_array_equal(counts.toarray(), binary.toarray())
+        expected = .2+.8*(1-np.exp(-np.array([1,120,10000])/600))
+        np.testing.assert_allclose(custom.toarray()[0], expected, rtol=1e-6)
+        self.assertTrue(np.all(np.diff(custom.data)>0))
+        _, counts2, target2 = interaction_matrices(frame, (1,3), playtime_scale=120)
+        np.testing.assert_array_equal(counts.toarray(), counts2.toarray())
+        self.assertGreater(target2[0,0], custom[0,0])
 
     def test_future_repeats_and_known_items_removed(self):
-        known = pd.DataFrame({"u": [0], "i": [0], "event": ["view"]})
+        known = pd.DataFrame({"u": [0], "i": [0], "minutes": [1]})
         future = pd.DataFrame({"u": [0, 0, 0], "i": [0, 1, 1]})
         users, truth, seen = relevance(future, known, (1, 3))
         np.testing.assert_array_equal(users, [0])
@@ -102,19 +101,18 @@ class MathematicalChecks(unittest.TestCase):
         _, _, ranking = evaluate(Constant(), np.array([0]), truth, seen)
         np.testing.assert_array_equal(ranking, [np.arange(1, 11)])
 
-    def test_metadata_uses_only_past_snapshots(self):
+    def test_metadata_content_and_unknown_handling(self):
+        import gzip
         with tempfile.TemporaryDirectory() as folder:
-            root = Path(folder)
-            (root / 'item_properties_part1.csv').write_text(
-                'timestamp,itemid,property,value\n10,1,categoryid,5\n30,1,categoryid,6\n', encoding='utf-8')
-            (root / 'item_properties_part2.csv').write_text(
-                'timestamp,itemid,property,value\n20,2,categoryid,7\n', encoding='utf-8')
-            (root / 'category_tree.csv').write_text(
-                'categoryid,parentid\n5,1\n6,2\n7,3\n', encoding='utf-8')
-            result = metadata(np.array([1, 2]), cutoff=20, root=root)
-            labels = np.array(result['category_labels'])[result['category']]
-            # Запись точно на cutoff тоже не доступна при правиле timestamp < cutoff.
-            np.testing.assert_array_equal(labels, ['5', 'UNKNOWN'])
+            path = Path(folder)/'steam_games.json.gz'
+            with gzip.open(path, 'wt', encoding='utf-8') as stream:
+                stream.write(repr({'id':'1','genres':['Action','Indie'],'developer':'A','title':'Game'})+'\n')
+                stream.write(repr({'id':'2','genres':[]})+'\n')
+            result=metadata(np.array([1,2,3]),root=folder)
+            labels=np.array(result['category_labels'])[result['category']]
+            np.testing.assert_array_equal(labels,['Action','UNKNOWN','UNKNOWN'])
+            self.assertEqual(result['missing_categories'],2)
+            self.assertEqual(result['titles'],['Game','2','3'])
 
 
 if __name__ == '__main__':
