@@ -1,0 +1,10 @@
+/data/
+/sources/
+/.venv/
+/artifacts/
+catboost_info/
+.catboost_info/
+*.pt
+*.pth
+*.cbm
+*.safetensors

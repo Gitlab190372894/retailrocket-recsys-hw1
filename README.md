@@ -2,6 +2,8 @@
 
 **Голов Михаил Андреевич, Б05-302**
 
+ДЗ 2 — [i2i-рекомендации на данных Дзена](hw2/experiments.ipynb). [Подготовка данных и запуск](hw2/DATA.md).
+
 ДЗ 1: сравнение персональных top-10 рекомендаций игр.
 Датасет — [Steam Video Game and Bundle Data, UCSD / McAuley Lab](https://mcauleylab.ucsd.edu/public_datasets/data/datasets.html#steam_data).
 Используются Australian Users/Items и метаданные Steam Games. Исходные данные не публикуются.
